@@ -8,33 +8,33 @@
 
 # Flame Story · CoopHub
 
-Спільне меню для збережень, позначок на карті та ефектів хаосу. Відкривається в грі без виходу із сесії.
+Manage saves, share map waypoints and control chaos effects from one in-game menu.
 
-**[Завантажити всі 4 моди](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [Лише CoopHub](https://github.com/k4d3in0sl4v/FlameStory-CoopHub/raw/refs/heads/main/downloads/FlameStory-CoopHub.zip) &nbsp; · &nbsp; [Контрольні суми](downloads/SHA256SUMS.txt)
+**[Download all four mods](https://github.com/k4d3in0sl4v/FlameStory-COOP/raw/refs/heads/main/downloads/FlameStory-Suite-0.3.zip)** &nbsp; · &nbsp; [CoopHub only](https://github.com/k4d3in0sl4v/FlameStory-CoopHub/raw/refs/heads/main/downloads/FlameStory-CoopHub.zip) &nbsp; · &nbsp; [Checksums](downloads/SHA256SUMS.txt)
 
-> **Сумісність** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · протокол 67
+> **Compatibility** · Windows x86 · Flame Story 1.7 · SA:COOP 0.3.5 · Protocol 67
 
-## Встановлення
+## Installation
 
-Для першого встановлення виберіть **усі 4 моди**. Окремий ZIP призначений для оновлення компонента. Меню потребує MoonLoader з Lua 5.1, CoopHub, CoopSave і CoopChaos одночасно.
+For a first installation, choose **Download all four mods**. Use the individual ZIP to update this component. The menu requires MoonLoader with Lua 5.1 and all three modules installed together — CoopHub, CoopSave and CoopChaos.
 
-Закрийте гру, зробіть резервну копію й розпакуйте ZIP у папку з `gta-sa.exe` на кожному ПК. 
+Close the game, back up the files you’ll replace and extract the ZIP into the folder containing `gta-sa.exe` on every PC.
 
-## Керування
+## Default controls
 
-| Типова клавіша | Дія |
+| Key | Action |
 | --- | --- |
-| `Insert` | Відкрити або закрити CoopHub |
-| `F6` | Збереження |
-| `F10` | Ефекти хаосу |
-| `F9` | Мережеве меню SA:COOP |
+| `Insert` | Open or close CoopHub |
+| `F6` | Open the save menu |
+| `F10` | Open the chaos controls |
+| `F9` | Open the SA:COOP network menu |
 
-Клавіші можна перепризначити. Якщо попередня збірка вже має власні налаштування, діють вони.
+You can rebind the keys. Existing settings take precedence over these defaults.
 
-### Якщо меню не відкривається
+## If the menu won’t open
 
-Перевірте у `moonloader/moonloader.log`, чи завантажився CoopHub. У папці `moonloader/lib` мають бути обидві бібліотеки — `coopSave.dll` і `coopChaos.dll`. У підпапці `CoopHub` потрібні Waypoint.lua, SavePoint.lua та Chaos.lua.
+Check `moonloader/moonloader.log` to see whether CoopHub loaded. Confirm that both `coopSave.dll` and `coopChaos.dll` are in `moonloader/lib/`. The `CoopHub/` subfolder should contain `Waypoint.lua`, `SavePoint.lua` and `Chaos.lua`.
 
 ---
 
-[Файли для гри](install/) · [Скрипти Lua](install/moonloader/) · [Архів першої публікації](archive/)
+[Game files](install/) · [Lua scripts](install/moonloader/) · [Original release archive](archive/)
